@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "GLP-1 Doctoralia Research Pipeline"
+message: "If you use this software, please cite the accompanying manuscript."
+type: software
+authors:
+  - name: "Anonymous"
+repository-code: "https://github.com/<your-user>/doctoralia-glp1-research"
+license: MIT
+keywords:
+  - "GLP-1"
+  - "pharmacovigilance"
+  - "design science research"
+  - "digital health"
+  - "patient experience"
+  - "Brazilian Portuguese"
+  - "Doctoralia"
+preferred-citation:
+  type: article
+  title: "Projeto de Plataformas Digitais para Suporte à Adesão Terapêutica: Uma Abordagem de Design Science em Terapias com GLP-1"
+  authors:
+    - name: "Anonymous"
+  year: 2026

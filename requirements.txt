@@ -1,0 +1,7 @@
+# Core HTTP and parsing
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# LLM classification
+anthropic>=0.40.0
